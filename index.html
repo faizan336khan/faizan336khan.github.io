@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faizan Khan — Websites, Automation & Shopify Themes</title>
+<meta name="description" content="Faizan Khan is a Software Engineering student building professional websites, automation workflows and premium Shopify themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',system-ui,sans-serif;background:#0b1020;color:#e8ecf8;line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;background:rgba(11,16,32,.9);backdrop-filter:blur(10px);border-bottom:1px solid #1e2745}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+  .logo{font-weight:800;font-size:20px}.logo span{color:#6ea8ff}
+  .links{display:flex;gap:24px;font-size:15px;color:#aeb9d6}
+  .links a:hover{color:#fff}
+  .hero{padding:90px 0 70px}
+  .badge{display:inline-block;padding:6px 14px;border:1px solid #2b3a66;border-radius:999px;font-size:13px;color:#9fc0ff;margin-bottom:22px}
+  h1{font-size:clamp(38px,6vw,64px);line-height:1.08;letter-spacing:-1px}
+  h1 span{color:#6ea8ff}
+  .sub{margin:22px 0 32px;font-size:18px;color:#aeb9d6;max-width:680px}
+  .btns{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{padding:13px 24px;border-radius:10px;font-weight:600;font-size:15px}
+  .btn-primary{background:#2f6bff;color:#fff}
+  .btn-ghost{border:1px solid #2b3a66;color:#e8ecf8}
+  section{padding:56px 0}
+  h2{font-size:30px;margin-bottom:10px}
+  .lead{color:#aeb9d6;margin-bottom:30px;max-width:680px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:#111830;border:1px solid #1e2745;border-radius:16px;padding:26px}
+  .card h3{font-size:18px;margin-bottom:8px}
+  .card p{color:#aeb9d6;font-size:15px}
+  .tag{display:inline-block;margin-top:14px;font-size:12px;color:#9fc0ff;border:1px solid #2b3a66;padding:4px 10px;border-radius:999px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skill{background:#111830;border:1px solid #1e2745;padding:9px 16px;border-radius:999px;font-size:14px}
+  footer{border-top:1px solid #1e2745;padding:34px 0;color:#8b97bb;font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  @media(max-width:640px){.links{display:none}.hero{padding:60px 0 50px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <div class="logo">Faizan<span>.</span>Khan</div>
+  <div class="links"><a href="#about">About</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <div class="badge">Software Engineering Student · 5th Semester · FUUAST Islamabad</div>
+    <h1>I build clean websites,<br>smart automation &amp; <span>premium Shopify themes.</span></h1>
+    <p class="sub">I'm Faizan Khan. I help businesses look professional online with fast, responsive websites, workflow automation, and modern e-commerce themes under my brand <strong>Themes by Faizan</strong>.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="https://www.freelancer.com/u/enggFaizan" target="_blank" rel="noopener">Hire me on Freelancer</a>
+      <a class="btn btn-ghost" href="https://github.com/faizan336khan" target="_blank" rel="noopener">View GitHub</a>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p class="lead">Software Engineering student at Federal Urdu University of Arts, Science &amp; Technology (FUUAST), Islamabad. My focus is practical, professional work: websites customers trust, automation that saves time, and Shopify themes that help stores sell.</p>
+  </section>
+
+  <section id="work">
+    <h2>Selected work</h2>
+    <p class="lead">A few things I'm building and learning from.</p>
+    <div class="grid">
+      <div class="card"><h3>VECTRA — Shopify Theme</h3><p>A premium dark Online Store 2.0 theme with a scroll-driven product hero, RGB product cards and a fully responsive storefront.</p><span class="tag">Shopify · Liquid · UI/UX</span></div>
+      <div class="card"><h3>Business Websites</h3><p>Professional multi-page websites and landing pages with simple colours, readable type and mobile-first layouts.</p><span class="tag">JavaScript · React · WordPress</span></div>
+      <div class="card"><h3>Automation Workflows</h3><p>Lead-management and business workflows that connect tools and remove repetitive manual work.</p><span class="tag">Python · n8n · Zapier · Make</span></div>
+      <div class="card"><h3>Calculator App</h3><p>A desktop calculator built while learning C# and object-oriented programming.</p><span class="tag">C#</span></div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="lead">Tools I use to design, build and automate.</p>
+    <div class="skills">
+      <span class="skill">Python</span><span class="skill">JavaScript</span><span class="skill">React</span>
+      <span class="skill">WordPress</span><span class="skill">Shopify / Liquid</span><span class="skill">C#</span>
+      <span class="skill">n8n</span><span class="skill">Zapier</span><span class="skill">Make</span>
+      <span class="skill">Figma</span><span class="skill">Photoshop</span><span class="skill">Illustrator</span><span class="skill">Canva</span>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Let's work together</h2>
+    <p class="lead">Need a website, an automation workflow, or a Shopify theme? Message me on Freelancer and tell me about your project.</p>
+    <div class="btns"><a class="btn btn-primary" href="https://www.freelancer.com/u/enggFaizan" target="_blank" rel="noopener">Contact on Freelancer</a></div>
+  </section>
+</main>
+
+<footer><div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;width:100%">
+  <div>© Faizan Khan · Themes by Faizan</div>
+  <div><a href="https://github.com/faizan336khan">GitHub</a> · <a href="https://www.freelancer.com/u/enggFaizan">Freelancer</a></div>
+</div></footer>
+</body>
+</html>
